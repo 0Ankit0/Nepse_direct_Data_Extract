@@ -1,8 +1,8 @@
 {
   "scraping_info": {
     "source_url": "https://www.nepalstock.com/company",
-    "scraped_at": "2026-03-09T08:09:19.218424",
-    "total_companies": 384
+    "scraped_at": "2026-12-03T06:42:39.883427",
+    "total_companies": 413
   },
   "companies": [
     {
@@ -202,8 +202,8 @@
       "Status": "Active",
       "Sector": "Microfinance",
       "Instrument": "Equity",
-      "Email": "rbchaudhary@nirdhan.com.np",
-      "Website": ""
+      "Email": "jagya.panta@nirdhan.com.np",
+      "Website": "www.nirdhan.com.np"
     },
     {
       "SN": "21",
@@ -222,8 +222,8 @@
       "Status": "Active",
       "Sector": "Microfinance",
       "Instrument": "Equity",
-      "Email": "ddbl@ddbank.org.np",
-      "Website": ""
+      "Email": "info@deproscbank.com.np",
+      "Website": "www.deproscbank.com.np"
     },
     {
       "SN": "23",
@@ -232,7 +232,7 @@
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Equity",
-      "Email": "RUDRA@sanimabank.com",
+      "Email": "sanima@sanimabank.com",
       "Website": "www.sanimabank.com"
     },
     {
@@ -292,7 +292,7 @@
       "Status": "Active",
       "Sector": "Non Life Insurance",
       "Instrument": "Equity",
-      "Email": "info@unitedajodinsurance.com",
+      "Email": "info@uail.com.np",
       "Website": "www.unitedajodinsurance.com"
     },
     {
@@ -402,8 +402,8 @@
       "Status": "Active",
       "Sector": "Manufacturing And Processing",
       "Instrument": "Equity",
-      "Email": "g.bhattarai@cg.holdings",
-      "Website": ""
+      "Email": "subash.acharya@nepallubeoil.com",
+      "Website": "www.nepallubeoil.com"
     },
     {
       "SN": "41",
@@ -537,16 +537,6 @@
     },
     {
       "SN": "54",
-      "Name": "Samriddhi Finance Company Limited",
-      "Symbol": "SFCL",
-      "Status": "Active",
-      "Sector": "Finance",
-      "Instrument": "Equity",
-      "Email": "cs@sfcl.com.np",
-      "Website": "http://www.wmerchantbank.com"
-    },
-    {
-      "SN": "55",
       "Name": "Guheshowori Merchant Bank & Finance Co. Ltd.",
       "Symbol": "GMFIL",
       "Status": "Active",
@@ -556,7 +546,7 @@
       "Website": "www.gmbf.com.np"
     },
     {
-      "SN": "56",
+      "SN": "55",
       "Name": "Swabalamban Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SWBBL",
       "Status": "Active",
@@ -566,7 +556,7 @@
       "Website": "www.swbbl.com.np"
     },
     {
-      "SN": "57",
+      "SN": "56",
       "Name": "ICFC Finance Limited",
       "Symbol": "ICFC",
       "Status": "Active",
@@ -576,7 +566,7 @@
       "Website": "www.icfc.com.np"
     },
     {
-      "SN": "58",
+      "SN": "57",
       "Name": "Excel Development Bank Ltd.",
       "Symbol": "EDBL",
       "Status": "Active",
@@ -586,7 +576,7 @@
       "Website": ""
     },
     {
-      "SN": "59",
+      "SN": "58",
       "Name": "Nepal Doorsanchar Company Limited",
       "Symbol": "NTC",
       "Status": "Active",
@@ -596,7 +586,7 @@
       "Website": "www.ntc.net.np"
     },
     {
-      "SN": "60",
+      "SN": "59",
       "Name": "Progressive Finance Limited",
       "Symbol": "PROFL",
       "Status": "Active",
@@ -606,7 +596,7 @@
       "Website": "http://www.pfltd.com.np"
     },
     {
-      "SN": "61",
+      "SN": "60",
       "Name": "Global IME Bank Limited",
       "Symbol": "GBIME",
       "Status": "Active",
@@ -616,7 +606,7 @@
       "Website": "http://www.globalimebank.com"
     },
     {
-      "SN": "62",
+      "SN": "61",
       "Name": "Citizens Bank International Limited",
       "Symbol": "CZBIL",
       "Status": "Active",
@@ -626,17 +616,17 @@
       "Website": "www.ctznbank.com"
     },
     {
-      "SN": "63",
+      "SN": "62",
       "Name": "Prime Commercial Bank Ltd.",
       "Symbol": "PCBL",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Equity",
-      "Email": "CS@pcbl.com.np",
+      "Email": "santosh.baral@pcbl.com.np",
       "Website": "www.primebank.com.np"
     },
     {
-      "SN": "64",
+      "SN": "63",
       "Name": "Lumbini Bikas Bank Ltd.",
       "Symbol": "LBBL",
       "Status": "Active",
@@ -646,7 +636,7 @@
       "Website": "www.lumbinibikasbank.com"
     },
     {
-      "SN": "65",
+      "SN": "64",
       "Name": "Arun Valley Hydropower Development Co. Ltd.",
       "Symbol": "AHPC",
       "Status": "Active",
@@ -656,7 +646,7 @@
       "Website": "https://arunhydro.com.np"
     },
     {
-      "SN": "66",
+      "SN": "65",
       "Name": "Miteri Development Bank Limited",
       "Symbol": "MDB",
       "Status": "Active",
@@ -666,7 +656,7 @@
       "Website": "http://www.miteribank.com.np"
     },
     {
-      "SN": "67",
+      "SN": "66",
       "Name": "Asian Life Insurance Co. Limited",
       "Symbol": "ALICL",
       "Status": "Active",
@@ -676,7 +666,7 @@
       "Website": "www.asianlife.com.np"
     },
     {
-      "SN": "68",
+      "SN": "67",
       "Name": "Himalayan Life Insurance Limited",
       "Symbol": "HLI",
       "Status": "Active",
@@ -686,7 +676,7 @@
       "Website": ""
     },
     {
-      "SN": "69",
+      "SN": "68",
       "Name": "Nerude Mirmire Laghubitta Bittiya Sanstha Limited",
       "Symbol": "NMLBBL",
       "Status": "Active",
@@ -696,7 +686,7 @@
       "Website": "https://www.nerudemirmire.com.np"
     },
     {
-      "SN": "70",
+      "SN": "69",
       "Name": "Agricultural Development Bank Limited",
       "Symbol": "ADBL",
       "Status": "Active",
@@ -706,7 +696,7 @@
       "Website": ""
     },
     {
-      "SN": "71",
+      "SN": "70",
       "Name": "Mahalaxmi Bikas Bank Ltd.",
       "Symbol": "MLBL",
       "Status": "Active",
@@ -716,7 +706,7 @@
       "Website": "http://www.mahalaxmibank.com"
     },
     {
-      "SN": "72",
+      "SN": "71",
       "Name": "SuryaJyoti Life Insurance Company Limited",
       "Symbol": "SJLIC",
       "Status": "Active",
@@ -726,7 +716,7 @@
       "Website": ""
     },
     {
-      "SN": "73",
+      "SN": "72",
       "Name": "Garima Bikas Bank Limited",
       "Symbol": "GBBL",
       "Status": "Active",
@@ -736,7 +726,7 @@
       "Website": "www.garimabank.com.np"
     },
     {
-      "SN": "74",
+      "SN": "73",
       "Name": "Jyoti Bikas Bank Limited",
       "Symbol": "JBBL",
       "Status": "Active",
@@ -746,7 +736,7 @@
       "Website": ""
     },
     {
-      "SN": "75",
+      "SN": "74",
       "Name": "Corporate Development Bank Limited",
       "Symbol": "CORBL",
       "Status": "Active",
@@ -756,7 +746,7 @@
       "Website": ""
     },
     {
-      "SN": "76",
+      "SN": "75",
       "Name": "Kamana Sewa Bikas Bank Limited",
       "Symbol": "KSBBL",
       "Status": "Active",
@@ -766,7 +756,7 @@
       "Website": "https://www.kamanasewabank.com/"
     },
     {
-      "SN": "77",
+      "SN": "76",
       "Name": "Multipurpose Finance Company  Limited",
       "Symbol": "MPFL",
       "Status": "Active",
@@ -776,7 +766,7 @@
       "Website": ""
     },
     {
-      "SN": "78",
+      "SN": "77",
       "Name": "Shangrila Development Bank Ltd.",
       "Symbol": "SADBL",
       "Status": "Active",
@@ -786,7 +776,7 @@
       "Website": "www.shangrilabank.com"
     },
     {
-      "SN": "79",
+      "SN": "78",
       "Name": "Shine Resunga Development Bank Ltd.",
       "Symbol": "SHINE",
       "Status": "Active",
@@ -796,7 +786,7 @@
       "Website": "https://srdb.com.np/"
     },
     {
-      "SN": "80",
+      "SN": "79",
       "Name": "Muktinath Bikas Bank Ltd.",
       "Symbol": "MNBBL",
       "Status": "Active",
@@ -806,7 +796,7 @@
       "Website": ""
     },
     {
-      "SN": "81",
+      "SN": "80",
       "Name": "First Micro Finance Laghubitta Bittiya Sanstha Limited",
       "Symbol": "FMDBL",
       "Status": "Active",
@@ -816,7 +806,7 @@
       "Website": "www.fmdb.com.np"
     },
     {
-      "SN": "82",
+      "SN": "81",
       "Name": "Manjushree Finance Ltd.",
       "Symbol": "MFIL",
       "Status": "Active",
@@ -826,7 +816,7 @@
       "Website": "manjushreefinance.com.np"
     },
     {
-      "SN": "83",
+      "SN": "82",
       "Name": "Nepal Bank Limited",
       "Symbol": "NBL",
       "Status": "Active",
@@ -836,7 +826,7 @@
       "Website": "www.nepalbank.com.np"
     },
     {
-      "SN": "84",
+      "SN": "83",
       "Name": "Swarojgar Laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "SLBBL",
       "Status": "Active",
@@ -846,7 +836,7 @@
       "Website": "www.slbbl.com.np"
     },
     {
-      "SN": "85",
+      "SN": "84",
       "Name": "NLG Insurance Company Ltd.",
       "Symbol": "NLG",
       "Status": "Active",
@@ -856,7 +846,7 @@
       "Website": ""
     },
     {
-      "SN": "86",
+      "SN": "85",
       "Name": "Sindhu Bikash Bank Ltd",
       "Symbol": "SINDU",
       "Status": "Active",
@@ -866,7 +856,7 @@
       "Website": ""
     },
     {
-      "SN": "87",
+      "SN": "86",
       "Name": "Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SKBBL",
       "Status": "Active",
@@ -876,7 +866,7 @@
       "Website": "http://www.skbbl.com.np"
     },
     {
-      "SN": "88",
+      "SN": "87",
       "Name": "Grameen Bikas Laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "GBLBS",
       "Status": "Active",
@@ -886,7 +876,7 @@
       "Website": "http://www.grameenbanknepal.com"
     },
     {
-      "SN": "89",
+      "SN": "88",
       "Name": "Reliance Finance Ltd.",
       "Symbol": "RLFL",
       "Status": "Active",
@@ -896,7 +886,7 @@
       "Website": ""
     },
     {
-      "SN": "90",
+      "SN": "89",
       "Name": "Sanima Mai Hydropower Ltd.",
       "Symbol": "SHPC",
       "Status": "Active",
@@ -906,7 +896,7 @@
       "Website": "www.maihydro.com"
     },
     {
-      "SN": "91",
+      "SN": "90",
       "Name": "Kalika Laghubitta Bittiya Sanstha Ltd",
       "Symbol": "KMCDB",
       "Status": "Active",
@@ -916,7 +906,7 @@
       "Website": "www.kalikabank.com.np"
     },
     {
-      "SN": "92",
+      "SN": "91",
       "Name": "Mithila LaghuBitta Bittiya Sanstha Limited",
       "Symbol": "MLBBL",
       "Status": "Active",
@@ -926,7 +916,7 @@
       "Website": "http://www.mldbank.com.np"
     },
     {
-      "SN": "93",
+      "SN": "92",
       "Name": "Ridi Power Company Limited",
       "Symbol": "RIDI",
       "Status": "Active",
@@ -936,7 +926,7 @@
       "Website": ""
     },
     {
-      "SN": "94",
+      "SN": "93",
       "Name": "Laxmi Laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "LLBS",
       "Status": "Active",
@@ -946,7 +936,7 @@
       "Website": "https://laxmilaghu.com.np/"
     },
     {
-      "SN": "95",
+      "SN": "94",
       "Name": "Barun Hydropower Co. Ltd.",
       "Symbol": "BARUN",
       "Status": "Active",
@@ -956,17 +946,17 @@
       "Website": ""
     },
     {
-      "SN": "96",
+      "SN": "95",
       "Name": "Vijaya laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "VLBS",
       "Status": "Active",
       "Sector": "Microfinance",
       "Instrument": "Equity",
       "Email": "vlbs@vlbs.com.np",
-      "Website": ""
+      "Website": "https://vlbs.com.np"
     },
     {
-      "SN": "97",
+      "SN": "96",
       "Name": "Himalayan Laghubitta Bittiya Sanstha Limited",
       "Symbol": "HLBSL",
       "Status": "Active",
@@ -976,7 +966,7 @@
       "Website": "www.himalayanlaghubitta.com"
     },
     {
-      "SN": "98",
+      "SN": "97",
       "Name": "Matribhumi Lagubitta Bittiya Sanstha Limited",
       "Symbol": "MATRI",
       "Status": "Active",
@@ -986,7 +976,7 @@
       "Website": "https://matribhumimf.com.np/"
     },
     {
-      "SN": "99",
+      "SN": "98",
       "Name": "Janautthan Samudayic Laghubitta Bittya Sanstha Limited",
       "Symbol": "JSLBB",
       "Status": "Active",
@@ -996,7 +986,7 @@
       "Website": ""
     },
     {
-      "SN": "100",
+      "SN": "99",
       "Name": "Api Power Company Ltd.",
       "Symbol": "API",
       "Status": "Active",
@@ -1006,7 +996,7 @@
       "Website": "www.apipower.com.np"
     },
     {
-      "SN": "101",
+      "SN": "100",
       "Name": "NMB  Microfinance Bittiya Sanstha Ltd.",
       "Symbol": "NMBMF",
       "Status": "Active",
@@ -1016,7 +1006,7 @@
       "Website": "http://www.cleanvillage.com.np"
     },
     {
-      "SN": "102",
+      "SN": "101",
       "Name": "Global IME Laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "GILB",
       "Status": "Active",
@@ -1026,7 +1016,7 @@
       "Website": "http://www.gilb.com.np"
     },
     {
-      "SN": "103",
+      "SN": "102",
       "Name": "Suryodaya Womi Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SWMF",
       "Status": "Active",
@@ -1036,7 +1026,7 @@
       "Website": "www.swmfi.com.np"
     },
     {
-      "SN": "104",
+      "SN": "103",
       "Name": "Mero Microfinance Bittiya Sanstha Ltd.",
       "Symbol": "MERO",
       "Status": "Active",
@@ -1046,7 +1036,7 @@
       "Website": "www.meromicrofinance.com"
     },
     {
-      "SN": "105",
+      "SN": "104",
       "Name": "Hydorelectricity Investment and Development Company Ltd",
       "Symbol": "HIDCL",
       "Status": "Active",
@@ -1056,7 +1046,7 @@
       "Website": "www.hidcl.org.np"
     },
     {
-      "SN": "106",
+      "SN": "105",
       "Name": "Ngadi Group Power Ltd.",
       "Symbol": "NGPL",
       "Status": "Active",
@@ -1066,7 +1056,7 @@
       "Website": "ngpl.com.npl"
     },
     {
-      "SN": "107",
+      "SN": "106",
       "Name": "Green Development Bank Ltd.",
       "Symbol": "GRDBL",
       "Status": "Active",
@@ -1076,7 +1066,7 @@
       "Website": "http://greenbank.com.np/"
     },
     {
-      "SN": "108",
+      "SN": "107",
       "Name": "National Laghubitta Bittiya Sanstha Limited",
       "Symbol": "NMFBS",
       "Status": "Active",
@@ -1086,7 +1076,7 @@
       "Website": "http://www.nationalmicrofinance.com.np"
     },
     {
-      "SN": "109",
+      "SN": "108",
       "Name": "RSDC Laghubitta Bittiya Sanstha Ltd.",
       "Symbol": "RSDC",
       "Status": "Active",
@@ -1096,7 +1086,7 @@
       "Website": "www.rsdcmf.com"
     },
     {
-      "SN": "110",
+      "SN": "109",
       "Name": "Khanikhola Hydropower Co. Ltd.",
       "Symbol": "KKHC",
       "Status": "Active",
@@ -1106,7 +1096,7 @@
       "Website": "www.kkhcl.com.np"
     },
     {
-      "SN": "111",
+      "SN": "110",
       "Name": "Dibyashwori Hydropower Ltd.",
       "Symbol": "DHPL",
       "Status": "Active",
@@ -1116,7 +1106,7 @@
       "Website": ""
     },
     {
-      "SN": "112",
+      "SN": "111",
       "Name": "Arun Kabeli Power Ltd.",
       "Symbol": "AKPL",
       "Status": "Active",
@@ -1126,7 +1116,7 @@
       "Website": ""
     },
     {
-      "SN": "113",
+      "SN": "112",
       "Name": "Forward Microfinance Laghubitta Bittiya Sanstha Limited",
       "Symbol": "FOWAD",
       "Status": "Active",
@@ -1136,7 +1126,7 @@
       "Website": "www.forwardmfbank.com.np"
     },
     {
-      "SN": "114",
+      "SN": "113",
       "Name": "Synergy Power Development Ltd.",
       "Symbol": "SPDL",
       "Status": "Active",
@@ -1146,7 +1136,7 @@
       "Website": "www.synergyhydro.com"
     },
     {
-      "SN": "115",
+      "SN": "114",
       "Name": "United Modi Hydropower Ltd.",
       "Symbol": "UMHL",
       "Status": "Active",
@@ -1156,7 +1146,7 @@
       "Website": "www.umh.com.np"
     },
     {
-      "SN": "116",
+      "SN": "115",
       "Name": "Samata Gharelu Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SMATA",
       "Status": "Active",
@@ -1166,7 +1156,7 @@
       "Website": "www.samata.org.np"
     },
     {
-      "SN": "117",
+      "SN": "116",
       "Name": "Chhyangdi Hydropower Ltd.",
       "Symbol": "CHL",
       "Status": "Active",
@@ -1176,7 +1166,7 @@
       "Website": ""
     },
     {
-      "SN": "118",
+      "SN": "117",
       "Name": "Himalayan Power Partner Ltd.",
       "Symbol": "HPPL",
       "Status": "Active",
@@ -1186,7 +1176,7 @@
       "Website": "http://www.hpp.com.np"
     },
     {
-      "SN": "119",
+      "SN": "118",
       "Name": "Mahuli Laghubitta Bittiya Sanstha Limited",
       "Symbol": "MSLB",
       "Status": "Active",
@@ -1196,7 +1186,7 @@
       "Website": "mslbsl.com.np"
     },
     {
-      "SN": "120",
+      "SN": "119",
       "Name": "Nepal Hydro Developers Ltd.",
       "Symbol": "NHDL",
       "Status": "Active",
@@ -1206,7 +1196,7 @@
       "Website": "www.charnawatihydro.com"
     },
     {
-      "SN": "121",
+      "SN": "120",
       "Name": "Siddhartha Equity Fund",
       "Symbol": "SEF",
       "Status": "Active",
@@ -1216,7 +1206,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "122",
+      "SN": "121",
       "Name": "Support Microfinance Bittiya Sanstha Ltd.",
       "Symbol": "SMB",
       "Status": "Active",
@@ -1226,7 +1216,7 @@
       "Website": "https://supportmicrofinance.com.np/"
     },
     {
-      "SN": "123",
+      "SN": "122",
       "Name": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
       "Symbol": "USLB",
       "Status": "Active",
@@ -1236,7 +1226,7 @@
       "Website": "https://unnatislbs.com.np"
     },
     {
-      "SN": "124",
+      "SN": "123",
       "Name": "Radhi Bidyut Company Ltd",
       "Symbol": "RADHI",
       "Status": "Active",
@@ -1246,17 +1236,7 @@
       "Website": "www.radhibidyut.com.np"
     },
     {
-      "SN": "125",
-      "Name": "Wean Nepal Laghubitta Bittiya Sanstha Limited",
-      "Symbol": "WNLB",
-      "Status": "Active",
-      "Sector": "Microfinance",
-      "Instrument": "Equity",
-      "Email": "nepalseva@gmail.com",
-      "Website": "www.weannepal.com"
-    },
-    {
-      "SN": "126",
+      "SN": "124",
       "Name": "Nadep Laghubittiya bittya Sanstha Ltd.",
       "Symbol": "NADEP",
       "Status": "Active",
@@ -1266,7 +1246,7 @@
       "Website": ""
     },
     {
-      "SN": "127",
+      "SN": "125",
       "Name": "Panchakanya Mai Hydropower Ltd",
       "Symbol": "PMHPL",
       "Status": "Active",
@@ -1276,7 +1256,7 @@
       "Website": ""
     },
     {
-      "SN": "128",
+      "SN": "126",
       "Name": "Kalika power Company Ltd",
       "Symbol": "KPCL",
       "Status": "Active",
@@ -1286,7 +1266,7 @@
       "Website": "www.kalikapower.com.np"
     },
     {
-      "SN": "129",
+      "SN": "127",
       "Name": "Ankhu Khola Jalvidhyut Company Ltd",
       "Symbol": "AKJCL",
       "Status": "Active",
@@ -1296,7 +1276,7 @@
       "Website": "www.aankhukholahydropower.com.np"
     },
     {
-      "SN": "130",
+      "SN": "128",
       "Name": "Joshi Hydropower Development Company Ltd",
       "Symbol": "JOSHI",
       "Status": "Active",
@@ -1306,7 +1286,7 @@
       "Website": "https://jhdc.com.np/"
     },
     {
-      "SN": "131",
+      "SN": "129",
       "Name": "Aarambha Chautari Laghubitta Bittiya Sanstha Limited",
       "Symbol": "ACLBSL",
       "Status": "Active",
@@ -1316,7 +1296,7 @@
       "Website": "www.aarambhachautari.com"
     },
     {
-      "SN": "132",
+      "SN": "130",
       "Name": "Upper Tamakoshi Hydropower Ltd",
       "Symbol": "UPPER",
       "Status": "Active",
@@ -1326,7 +1306,7 @@
       "Website": "www.tamakhosihydro.org.np"
     },
     {
-      "SN": "133",
+      "SN": "131",
       "Name": "Samudayik Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SLBSL",
       "Status": "Active",
@@ -1336,17 +1316,17 @@
       "Website": "www.slbsl.com.np"
     },
     {
-      "SN": "134",
+      "SN": "132",
       "Name": "Ghalemdi Hydro Limited",
       "Symbol": "GHL",
       "Status": "Active",
       "Sector": "Hydro Power",
       "Instrument": "Equity",
-      "Email": "relinarenergy@gmail.com",
+      "Email": "info@ghalemdi.com",
       "Website": "www.ghalemdi.com"
     },
     {
-      "SN": "135",
+      "SN": "133",
       "Name": "Asha Laghubitta Bittiya Sanstha Ltd",
       "Symbol": "ALBSL",
       "Status": "Active",
@@ -1356,7 +1336,7 @@
       "Website": "www.ashamicrofinance.com.np"
     },
     {
-      "SN": "136",
+      "SN": "134",
       "Name": "SHIVAM CEMENTS LTD",
       "Symbol": "SHIVM",
       "Status": "Active",
@@ -1366,17 +1346,17 @@
       "Website": "www.shivamcement.com"
     },
     {
-      "SN": "137",
+      "SN": "135",
       "Name": "UNIVERSAL POWER COMPANY LTD",
       "Symbol": "UPCL",
       "Status": "Active",
       "Sector": "Hydro Power",
       "Instrument": "Equity",
-      "Email": "upcl.share@tkkhp.com.np",
+      "Email": "universal2067@gmail.com",
       "Website": "www.universalpowercompany.com.np"
     },
     {
-      "SN": "138",
+      "SN": "136",
       "Name": "Mountain Hydro Nepal Limited",
       "Symbol": "MHNL",
       "Status": "Active",
@@ -1386,7 +1366,7 @@
       "Website": "www.mountainhydronepal.com.np"
     },
     {
-      "SN": "139",
+      "SN": "137",
       "Name": "Panchthar Power Compant Limited",
       "Symbol": "PPCL",
       "Status": "Active",
@@ -1396,7 +1376,7 @@
       "Website": "www.ppcl.com.np"
     },
     {
-      "SN": "140",
+      "SN": "138",
       "Name": "Ganapati Laghubitta Bittiya Sanstha Limited",
       "Symbol": "GMFBS",
       "Status": "Active",
@@ -1406,7 +1386,7 @@
       "Website": "www.ganapatimicro.com.np"
     },
     {
-      "SN": "141",
+      "SN": "139",
       "Name": "Himalaya Urja Bikas Company Limited",
       "Symbol": "HURJA",
       "Status": "Active",
@@ -1416,7 +1396,7 @@
       "Website": "www.himalurja.com"
     },
     {
-      "SN": "142",
+      "SN": "140",
       "Name": "10% NIC Asia Debenture 2085/86",
       "Symbol": "NICAD85/86",
       "Status": "Active",
@@ -1426,27 +1406,27 @@
       "Website": "www.nicasiabank.com"
     },
     {
-      "SN": "143",
+      "SN": "141",
       "Name": "Gurans Laghubitta Bittiya Sanstha Limited",
       "Symbol": "GLBSL",
       "Status": "Active",
       "Sector": "Microfinance",
       "Instrument": "Equity",
-      "Email": "guranslbbs@gmail.com",
-      "Website": "www.guranslaghubitta.com.np"
+      "Email": "info@glbsl.com.np",
+      "Website": "www.glbsl.com.np"
     },
     {
-      "SN": "144",
+      "SN": "142",
       "Name": "10% Sanima Bank Limited Debenture",
       "Symbol": "SAND2085",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "RUDRA@sanimabank.com",
+      "Email": "sanima@sanimabank.com",
       "Website": "www.sanimabank.com"
     },
     {
-      "SN": "145",
+      "SN": "143",
       "Name": "Swabhimaan Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SMFBS",
       "Status": "Active",
@@ -1456,7 +1436,7 @@
       "Website": "www.swabhimaanmicrofinance.com"
     },
     {
-      "SN": "146",
+      "SN": "144",
       "Name": "Union Hydropower Limited",
       "Symbol": "UNHPL",
       "Status": "Active",
@@ -1466,17 +1446,17 @@
       "Website": "www.unionhydropower.com.np"
     },
     {
-      "SN": "147",
+      "SN": "145",
       "Name": "Infinity Laghubitta Bittiya Sanstha Limited",
       "Symbol": "ILBS",
       "Status": "Active",
       "Sector": "Microfinance",
       "Instrument": "Equity",
       "Email": "ilbslfinance@gmail.com",
-      "Website": "www.infinitymbsl.com"
+      "Website": "www.infinitylbsl.com.np"
     },
     {
-      "SN": "148",
+      "SN": "146",
       "Name": "NABIL BALANCED FUND-2",
       "Symbol": "NBF2",
       "Status": "Active",
@@ -1486,7 +1466,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "149",
+      "SN": "147",
       "Name": "RASUWAGADHI HYDROPOWER COMPANY LIMITED",
       "Symbol": "RHPL",
       "Status": "Active",
@@ -1496,7 +1476,7 @@
       "Website": "www.rghpcl.com.np"
     },
     {
-      "SN": "150",
+      "SN": "148",
       "Name": "SANJEN JALAVIDHYUT COMPANY LIMITED",
       "Symbol": "SJCL",
       "Status": "Active",
@@ -1506,7 +1486,7 @@
       "Website": "www.sjcl.com.np"
     },
     {
-      "SN": "151",
+      "SN": "149",
       "Name": "10 % NMB DEBENTURE 2085",
       "Symbol": "NMBD2085",
       "Status": "Active",
@@ -1516,17 +1496,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "152",
-      "Name": "10.5 % NEPAL INVESTMENT DEBENTURE 2082",
-      "Symbol": "NIBD2082",
-      "Status": "Active",
-      "Sector": "Commercial Banks",
-      "Instrument": "Non-Convertible Debentures",
-      "Email": "info@nimb.com.np",
-      "Website": "http://www.nimb.com.np"
-    },
-    {
-      "SN": "153",
+      "SN": "150",
       "Name": "10.25% NBBL Debenture 2085",
       "Symbol": "NBBD2085",
       "Status": "Active",
@@ -1536,7 +1506,7 @@
       "Website": ""
     },
     {
-      "SN": "154",
+      "SN": "151",
       "Name": "Siddhartha Investment Growth Scheme - 2",
       "Symbol": "SIGS2",
       "Status": "Active",
@@ -1546,7 +1516,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "155",
+      "SN": "152",
       "Name": "Saptakoshi Development Bank Ltd",
       "Symbol": "SAPDBL",
       "Status": "Active",
@@ -1556,17 +1526,7 @@
       "Website": "www.skdbl.com.np"
     },
     {
-      "SN": "156",
-      "Name": "CITIZENS MUTUAL FUND 2",
-      "Symbol": "CMF2",
-      "Status": "Active",
-      "Sector": "Mutual Fund",
-      "Instrument": "Mutual Funds",
-      "Email": "info@cbilcapital.com",
-      "Website": "www.cbilcapital.com"
-    },
-    {
-      "SN": "157",
+      "SN": "153",
       "Name": "NIC Asia Balanced Fund",
       "Symbol": "NICBF",
       "Status": "Active",
@@ -1576,17 +1536,7 @@
       "Website": "www.nicasiacapital.com"
     },
     {
-      "SN": "158",
-      "Name": "10.25% SBL Debenture 2083",
-      "Symbol": "SBLD83",
-      "Status": "Active",
-      "Sector": "Commercial Banks",
-      "Instrument": "Non-Convertible Debentures",
-      "Email": "laxman.ghimire@sbl.com.np",
-      "Website": "www.siddharthabank.com"
-    },
-    {
-      "SN": "159",
+      "SN": "154",
       "Name": "10.25% Machhapuchhre Bank Debenture 2085",
       "Symbol": "MBLD2085",
       "Status": "Active",
@@ -1596,37 +1546,7 @@
       "Website": "http://www.machbank.com"
     },
     {
-      "SN": "160",
-      "Name": "NMB 50",
-      "Symbol": "NMB50",
-      "Status": "Active",
-      "Sector": "Mutual Fund",
-      "Instrument": "Mutual Funds",
-      "Email": "mutualfunds@nmbcl.com.np",
-      "Website": "www.nmbcl.com.np"
-    },
-    {
-      "SN": "161",
-      "Name": "10.25% NIC Asia Debenture 2083/84",
-      "Symbol": "NICD83/84",
-      "Status": "Active",
-      "Sector": "Commercial Banks",
-      "Instrument": "Non-Convertible Debentures",
-      "Email": "nica.nots@nicasiabank.com",
-      "Website": "www.nicasiabank.com"
-    },
-    {
-      "SN": "162",
-      "Name": "10% Himalayan Bank Debenture 2083",
-      "Symbol": "HBLD83",
-      "Status": "Active",
-      "Sector": "Commercial Banks",
-      "Instrument": "Non-Convertible Debentures",
-      "Email": "legal@himalayanbank.com",
-      "Website": "https://www.himalayanbank.com"
-    },
-    {
-      "SN": "163",
+      "SN": "155",
       "Name": "10.25% Prabhu Bank  Debenture 2086",
       "Symbol": "PBLD86",
       "Status": "Active",
@@ -1636,7 +1556,7 @@
       "Website": ""
     },
     {
-      "SN": "164",
+      "SN": "156",
       "Name": "Sunrise First Mutual Fund",
       "Symbol": "SFMF",
       "Status": "Active",
@@ -1646,7 +1566,7 @@
       "Website": "www.laxmisunrise.com"
     },
     {
-      "SN": "165",
+      "SN": "157",
       "Name": "10.25% Sunrise Bank Debenture 2083",
       "Symbol": "SRBLD83",
       "Status": "Active",
@@ -1656,7 +1576,7 @@
       "Website": ""
     },
     {
-      "SN": "166",
+      "SN": "158",
       "Name": "10% Laxmi Bank Debenture 2086",
       "Symbol": "LBLD86",
       "Status": "Active",
@@ -1666,7 +1586,7 @@
       "Website": "www.laxmisunrise.com"
     },
     {
-      "SN": "167",
+      "SN": "159",
       "Name": "Himal Dolakha Hydropower Company Limited",
       "Symbol": "HDHPC",
       "Status": "Active",
@@ -1676,7 +1596,7 @@
       "Website": "www.himaldolakhahydro.com"
     },
     {
-      "SN": "168",
+      "SN": "160",
       "Name": "Nepal Reinsurance Company Limited",
       "Symbol": "NRIC",
       "Status": "Active",
@@ -1686,7 +1606,7 @@
       "Website": "www.nepalre.com.np"
     },
     {
-      "SN": "169",
+      "SN": "161",
       "Name": "12% ICFC Finance Limited Debenture 2083",
       "Symbol": "ICFCD83",
       "Status": "Active",
@@ -1696,7 +1616,7 @@
       "Website": "www.icfc.com.np"
     },
     {
-      "SN": "170",
+      "SN": "162",
       "Name": "12 % Goodwill Finance Limited Debenture 2083",
       "Symbol": "GWFD83",
       "Status": "Active",
@@ -1706,7 +1626,7 @@
       "Website": "https://goodwillfinance.com.np/"
     },
     {
-      "SN": "171",
+      "SN": "163",
       "Name": "10.25% KBL Debenture 2086",
       "Symbol": "KBLD86",
       "Status": "Active",
@@ -1716,7 +1636,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "172",
+      "SN": "164",
       "Name": "10.35% Agricultural Bank Debenture 2083",
       "Symbol": "ADBLD83",
       "Status": "Active",
@@ -1726,7 +1646,7 @@
       "Website": ""
     },
     {
-      "SN": "173",
+      "SN": "165",
       "Name": "NIC ASIA Laghubitta Bittiya Sanstha Limited",
       "Symbol": "NICLBSL",
       "Status": "Active",
@@ -1736,7 +1656,7 @@
       "Website": "www.nicasialaghubitta.com"
     },
     {
-      "SN": "174",
+      "SN": "166",
       "Name": "10.25% Citizens Bank Debenture 2086",
       "Symbol": "CIZBD86",
       "Status": "Active",
@@ -1746,7 +1666,7 @@
       "Website": "www.ctznbank.com"
     },
     {
-      "SN": "175",
+      "SN": "167",
       "Name": "10% Nepal SBI Bank Debenture 2086",
       "Symbol": "SBIBD86",
       "Status": "Active",
@@ -1756,7 +1676,7 @@
       "Website": "https://nsbl.statebank"
     },
     {
-      "SN": "176",
+      "SN": "168",
       "Name": "10% Nabil Debenture 2082",
       "Symbol": "NBLD82",
       "Status": "Active",
@@ -1766,7 +1686,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "177",
+      "SN": "169",
       "Name": "Sampada Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SMPDA",
       "Status": "Active",
@@ -1776,7 +1696,7 @@
       "Website": "https://www.sampadalaghubitta.com.np/"
     },
     {
-      "SN": "178",
+      "SN": "170",
       "Name": "NRN Infrastructure and Development Limited",
       "Symbol": "NRN",
       "Status": "Active",
@@ -1786,7 +1706,7 @@
       "Website": "www.nrnil.com"
     },
     {
-      "SN": "179",
+      "SN": "171",
       "Name": "Laxmi Unnati Kosh",
       "Symbol": "LUK",
       "Status": "Active",
@@ -1796,7 +1716,7 @@
       "Website": "www.laxmicapital.com.np"
     },
     {
-      "SN": "180",
+      "SN": "172",
       "Name": "Liberty Energy Company Limited",
       "Symbol": "LEC",
       "Status": "Active",
@@ -1806,7 +1726,7 @@
       "Website": "www.libertyenergy.com.np"
     },
     {
-      "SN": "181",
+      "SN": "173",
       "Name": "10% Prabhu Bank Debenture 2084",
       "Symbol": "PBLD84",
       "Status": "Active",
@@ -1816,7 +1736,7 @@
       "Website": ""
     },
     {
-      "SN": "182",
+      "SN": "174",
       "Name": "Shiva Shree Hydropower Ltd",
       "Symbol": "SSHL",
       "Status": "Active",
@@ -1826,7 +1746,7 @@
       "Website": "www.shivashreehdyro.com"
     },
     {
-      "SN": "183",
+      "SN": "175",
       "Name": "Sanima GIC Insurance Limited",
       "Symbol": "SGIC",
       "Status": "Active",
@@ -1836,7 +1756,7 @@
       "Website": "www.sgic.com.np"
     },
     {
-      "SN": "184",
+      "SN": "176",
       "Name": "8.5% SBL Debenture 2084",
       "Symbol": "SBLD84",
       "Status": "Active",
@@ -1846,7 +1766,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "185",
+      "SN": "177",
       "Name": "Mountain Energy Nepal Limited",
       "Symbol": "MEN",
       "Status": "Active",
@@ -1856,7 +1776,7 @@
       "Website": "www.mountainenergy.com.np"
     },
     {
-      "SN": "186",
+      "SN": "178",
       "Name": "United IDI Mardi RB Hydropower Limited.",
       "Symbol": "UMRH",
       "Status": "Active",
@@ -1866,7 +1786,7 @@
       "Website": "www.idimardihydro.com.np"
     },
     {
-      "SN": "187",
+      "SN": "179",
       "Name": "Prabhu Mahalaxmi Life Insurance Limited",
       "Symbol": "PMLI",
       "Status": "Active",
@@ -1876,7 +1796,7 @@
       "Website": "www.pmlil.com"
     },
     {
-      "SN": "188",
+      "SN": "180",
       "Name": "Chandragiri Hills Limited",
       "Symbol": "CGH",
       "Status": "Active",
@@ -1886,37 +1806,37 @@
       "Website": "www.chandragirihills.com"
     },
     {
-      "SN": "189",
+      "SN": "181",
       "Name": "Nepal Infrastructure Bank Limited",
       "Symbol": "NIFRA",
       "Status": "Active",
       "Sector": "Investment",
       "Instrument": "Equity",
-      "Email": "iswor.gautam@nifrabank.com",
+      "Email": "jeeva.sapkota@nifrabank.com",
       "Website": "https://www.nifrabank.com"
     },
     {
-      "SN": "190",
+      "SN": "182",
       "Name": "8.5% Sanima Debenture 2087",
       "Symbol": "SBD87",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "RUDRA@sanimabank.com",
+      "Email": "sanima@sanimabank.com",
       "Website": "www.sanimabank.com"
     },
     {
-      "SN": "191",
+      "SN": "183",
       "Name": "Sanima Large Cap Fund",
       "Symbol": "SLCF",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Mutual Funds",
-      "Email": "RUDRA@sanimabank.com",
+      "Email": "sanima@sanimabank.com",
       "Website": "www.sanimabank.com"
     },
     {
-      "SN": "192",
+      "SN": "184",
       "Name": "GreenLife Hydropower Limited",
       "Symbol": "GLH",
       "Status": "Active",
@@ -1926,7 +1846,7 @@
       "Website": "www.greenlifehydropower.com.np"
     },
     {
-      "SN": "193",
+      "SN": "185",
       "Name": "Mahila Lagubitta Bittiya Sanstha Limited",
       "Symbol": "MLBSL",
       "Status": "Active",
@@ -1936,7 +1856,7 @@
       "Website": "www.mlbsl.com.np"
     },
     {
-      "SN": "194",
+      "SN": "186",
       "Name": "8.5% Nepal Investment Bank Debenture 2084",
       "Symbol": "NIBD84",
       "Status": "Active",
@@ -1946,7 +1866,7 @@
       "Website": "http://www.nimb.com.np"
     },
     {
-      "SN": "195",
+      "SN": "187",
       "Name": "9.5% Manjushree Finance Limited Debenture 2085",
       "Symbol": "MFLD85",
       "Status": "Active",
@@ -1956,7 +1876,7 @@
       "Website": "manjushreefinance.com.np"
     },
     {
-      "SN": "196",
+      "SN": "188",
       "Name": "Kumari Equity Fund",
       "Symbol": "KEF",
       "Status": "Active",
@@ -1966,7 +1886,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "197",
+      "SN": "189",
       "Name": "Singati Hydro Energy Limited",
       "Symbol": "SHEL",
       "Status": "Active",
@@ -1976,7 +1896,7 @@
       "Website": "www.singatihydro.com"
     },
     {
-      "SN": "198",
+      "SN": "190",
       "Name": "Ru Ru Jalbidhyut Pariyojana Limited",
       "Symbol": "RURU",
       "Status": "Active",
@@ -1986,7 +1906,7 @@
       "Website": "www.ruruhydro.com"
     },
     {
-      "SN": "199",
+      "SN": "191",
       "Name": "9.5% NCC Debenture 2086",
       "Symbol": "NCCD86",
       "Status": "Active",
@@ -1996,7 +1916,7 @@
       "Website": "http://www.nccbank.com.np"
     },
     {
-      "SN": "200",
+      "SN": "192",
       "Name": "Sunrise Bluechip Fund",
       "Symbol": "SBCF",
       "Status": "Active",
@@ -2006,7 +1926,7 @@
       "Website": ""
     },
     {
-      "SN": "201",
+      "SN": "193",
       "Name": "CEDB Holdings Limited",
       "Symbol": "CHDC",
       "Status": "Active",
@@ -2016,7 +1936,7 @@
       "Website": "www.chdc.com.np"
     },
     {
-      "SN": "202",
+      "SN": "194",
       "Name": "Prabhu Select Fund",
       "Symbol": "PSF",
       "Status": "Active",
@@ -2026,7 +1946,7 @@
       "Website": ""
     },
     {
-      "SN": "203",
+      "SN": "195",
       "Name": "9% Kamana Sewa Bikas Bank Limited Debenture 2087",
       "Symbol": "KSBBLD87",
       "Status": "Active",
@@ -2036,7 +1956,7 @@
       "Website": "https://www.kamanasewabank.com/"
     },
     {
-      "SN": "204",
+      "SN": "196",
       "Name": "NIBL Samriddhi Fund -2",
       "Symbol": "NIBSF2",
       "Status": "Active",
@@ -2046,7 +1966,7 @@
       "Website": "http://www.nimb.com.np"
     },
     {
-      "SN": "205",
+      "SN": "197",
       "Name": "Jeevan Bikas Laghubitta  Bittya Sanstha Ltd",
       "Symbol": "JBLB",
       "Status": "Active",
@@ -2056,7 +1976,7 @@
       "Website": "www.jeevanbikasmf.com"
     },
     {
-      "SN": "206",
+      "SN": "198",
       "Name": "8.5% Nepal Bank Debenture 2087",
       "Symbol": "NBLD87",
       "Status": "Active",
@@ -2066,7 +1986,7 @@
       "Website": "www.nepalbank.com.np"
     },
     {
-      "SN": "207",
+      "SN": "199",
       "Name": "4% Agricultural Bond",
       "Symbol": "ADBLB",
       "Status": "Active",
@@ -2076,7 +1996,7 @@
       "Website": ""
     },
     {
-      "SN": "208",
+      "SN": "200",
       "Name": "8.5% BOK Debenture 2086",
       "Symbol": "BOKD86",
       "Status": "Active",
@@ -2086,7 +2006,7 @@
       "Website": ""
     },
     {
-      "SN": "209",
+      "SN": "201",
       "Name": "8.5% Prabhu Bank Debenture 2087",
       "Symbol": "PBLD87",
       "Status": "Active",
@@ -2096,7 +2016,7 @@
       "Website": ""
     },
     {
-      "SN": "210",
+      "SN": "202",
       "Name": "NMB Debenture 8.50% - 2087/88",
       "Symbol": "NMBD87/88",
       "Status": "Active",
@@ -2106,7 +2026,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "211",
+      "SN": "203",
       "Name": "NMB Energy Bond 4% - 2092/93",
       "Symbol": "NMBEB92/93",
       "Status": "Active",
@@ -2116,7 +2036,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "212",
+      "SN": "204",
       "Name": "NIC Asia Select Fund 30",
       "Symbol": "NICSF",
       "Status": "Active",
@@ -2126,7 +2046,7 @@
       "Website": "www.nicasiacapital.com"
     },
     {
-      "SN": "213",
+      "SN": "205",
       "Name": "RBB Mutual Fund 1",
       "Symbol": "RMF1",
       "Status": "Active",
@@ -2136,7 +2056,7 @@
       "Website": "www.rbbmbl.com.np"
     },
     {
-      "SN": "214",
+      "SN": "206",
       "Name": "Muktinath Debenture 2084/85",
       "Symbol": "MND84/85",
       "Status": "Active",
@@ -2146,7 +2066,7 @@
       "Website": ""
     },
     {
-      "SN": "215",
+      "SN": "207",
       "Name": "Sanima Reliance Life Insurance Limited",
       "Symbol": "SRLI",
       "Status": "Active",
@@ -2156,7 +2076,7 @@
       "Website": "www.sanimareliancelife.com"
     },
     {
-      "SN": "216",
+      "SN": "208",
       "Name": "8.5% Laxmi Bank Debenture 2088",
       "Symbol": "LBLD88",
       "Status": "Active",
@@ -2166,17 +2086,17 @@
       "Website": "www.laxmisunrise.com"
     },
     {
-      "SN": "217",
+      "SN": "209",
       "Name": "8.75 % Prime Debenture 2085",
       "Symbol": "PBD85",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "CS@pcbl.com.np",
+      "Email": "santosh.baral@pcbl.com.np",
       "Website": "www.primebank.com.np"
     },
     {
-      "SN": "218",
+      "SN": "210",
       "Name": "Shangri-la Development Bank Debenture 2087",
       "Symbol": "SDBD87",
       "Status": "Active",
@@ -2186,7 +2106,7 @@
       "Website": "www.shangrilabank.com"
     },
     {
-      "SN": "219",
+      "SN": "211",
       "Name": "8.5% Machhapuchchhre Debenture 2087",
       "Symbol": "MBLD87",
       "Status": "Active",
@@ -2196,7 +2116,7 @@
       "Website": "http://www.machbank.com"
     },
     {
-      "SN": "220",
+      "SN": "212",
       "Name": "NIC ASIA Rinpatra 2088",
       "Symbol": "NICD88",
       "Status": "Active",
@@ -2206,7 +2126,7 @@
       "Website": "www.nicasiabank.com"
     },
     {
-      "SN": "221",
+      "SN": "213",
       "Name": "8.5% RBBL Debenture 2083",
       "Symbol": "RBBD83",
       "Status": "Active",
@@ -2216,7 +2136,7 @@
       "Website": "www.rbb.com.np"
     },
     {
-      "SN": "222",
+      "SN": "214",
       "Name": "Global IME Bank Limited Debenture 2086/87",
       "Symbol": "GBILD86/87",
       "Status": "Active",
@@ -2226,7 +2146,7 @@
       "Website": "http://www.globalimebank.com"
     },
     {
-      "SN": "223",
+      "SN": "215",
       "Name": "Mailung Khola Jal Vidhyut Company Limited",
       "Symbol": "MKJC",
       "Status": "Active",
@@ -2236,7 +2156,7 @@
       "Website": "www.mailunhkhola.com.np"
     },
     {
-      "SN": "224",
+      "SN": "216",
       "Name": "Manushi Laghubitta Bittiya Sanstha Limited",
       "Symbol": "MLBS",
       "Status": "Active",
@@ -2246,7 +2166,7 @@
       "Website": "https://www.manushilbs.com"
     },
     {
-      "SN": "225",
+      "SN": "217",
       "Name": "Jyoti Bikash Bank Bond 2087",
       "Symbol": "JBBD87",
       "Status": "Active",
@@ -2256,7 +2176,7 @@
       "Website": ""
     },
     {
-      "SN": "226",
+      "SN": "218",
       "Name": "Sahas Urja Limited",
       "Symbol": "SAHAS",
       "Status": "Active",
@@ -2266,7 +2186,7 @@
       "Website": "www.sahasurja.com"
     },
     {
-      "SN": "227",
+      "SN": "219",
       "Name": "Terhathum Power Company Limited",
       "Symbol": "TPC",
       "Status": "Active",
@@ -2276,7 +2196,7 @@
       "Website": "http://terhathumpower.com/"
     },
     {
-      "SN": "228",
+      "SN": "220",
       "Name": "Mega Mutual Fund -1",
       "Symbol": "MMF1",
       "Status": "Active",
@@ -2286,7 +2206,7 @@
       "Website": ""
     },
     {
-      "SN": "229",
+      "SN": "221",
       "Name": "Nabil Balanced Fund-3",
       "Symbol": "NBF3",
       "Status": "Active",
@@ -2296,7 +2216,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "230",
+      "SN": "222",
       "Name": "Samling Power Company Limited",
       "Symbol": "SPC",
       "Status": "Active",
@@ -2306,7 +2226,7 @@
       "Website": "spcl.com.np"
     },
     {
-      "SN": "231",
+      "SN": "223",
       "Name": "Nyadi Hydropower Limited",
       "Symbol": "NYADI",
       "Status": "Active",
@@ -2316,7 +2236,7 @@
       "Website": "www.nhl.com.np"
     },
     {
-      "SN": "232",
+      "SN": "224",
       "Name": "Nabil Debenture 2085",
       "Symbol": "NBLD85",
       "Status": "Active",
@@ -2326,7 +2246,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "233",
+      "SN": "225",
       "Name": "Agricultural Bond (8 Year)",
       "Symbol": "ADBLB86",
       "Status": "Active",
@@ -2336,7 +2256,7 @@
       "Website": ""
     },
     {
-      "SN": "234",
+      "SN": "226",
       "Name": "Agricultural Bond (9 Year)",
       "Symbol": "ADBLB87",
       "Status": "Active",
@@ -2346,7 +2266,7 @@
       "Website": ""
     },
     {
-      "SN": "235",
+      "SN": "227",
       "Name": "Madhya Bhotekoshi Jalavidyut Company Limited",
       "Symbol": "MBJC",
       "Status": "Active",
@@ -2356,17 +2276,17 @@
       "Website": "www.mbjcl.com.np"
     },
     {
-      "SN": "236",
+      "SN": "228",
       "Name": "Buddha Bhumi Nepal Hydropower Company Limited",
       "Symbol": "BNHC",
       "Status": "Active",
       "Sector": "Hydro Power",
       "Instrument": "Equity",
-      "Email": "lowertadi@gmail.com",
+      "Email": "info@buddhabhumi.com",
       "Website": "buddhabhuminepalhydro.com.np"
     },
     {
-      "SN": "237",
+      "SN": "229",
       "Name": "Garima Debenture, 2085",
       "Symbol": "GBBD85",
       "Status": "Active",
@@ -2376,7 +2296,7 @@
       "Website": "www.garimabank.com.np"
     },
     {
-      "SN": "238",
+      "SN": "230",
       "Name": "Emerging Nepal Limited",
       "Symbol": "ENL",
       "Status": "Active",
@@ -2386,7 +2306,7 @@
       "Website": "https://www.emergingnep.com"
     },
     {
-      "SN": "239",
+      "SN": "231",
       "Name": "NESDO Sambridha Laghubitta Bittiya Sanstha Limited",
       "Symbol": "NESDO",
       "Status": "Active",
@@ -2396,7 +2316,7 @@
       "Website": "https://slbs.nesdonepal.org"
     },
     {
-      "SN": "240",
+      "SN": "232",
       "Name": "Civil Bank Debenture 2088",
       "Symbol": "CBLD88",
       "Status": "Active",
@@ -2406,7 +2326,7 @@
       "Website": ""
     },
     {
-      "SN": "241",
+      "SN": "233",
       "Name": "Everest Bank Limited",
       "Symbol": "EBLD86",
       "Status": "Active",
@@ -2416,7 +2336,7 @@
       "Website": "www.everestbankltd.com"
     },
     {
-      "SN": "242",
+      "SN": "234",
       "Name": "Green Ventures Limited",
       "Symbol": "GVL",
       "Status": "Active",
@@ -2426,17 +2346,17 @@
       "Website": "www.greenventuresnepal.com"
     },
     {
-      "SN": "243",
+      "SN": "235",
       "Name": "Balephi Hydropower Limited",
       "Symbol": "BHL",
       "Status": "Active",
       "Sector": "Hydro Power",
       "Instrument": "Equity",
-      "Email": "info.balephi@gmail.com",
+      "Email": "info@balephihydro.com",
       "Website": "www.balephihydro.com"
     },
     {
-      "SN": "244",
+      "SN": "236",
       "Name": "Upakar Laghubitta Bittiya Sanstha Limited",
       "Symbol": "ULBSL",
       "Status": "Active",
@@ -2446,7 +2366,7 @@
       "Website": "www.ulbsl.com.np"
     },
     {
-      "SN": "245",
+      "SN": "237",
       "Name": "CYC Nepal Laghubitta Bittiya Sanstha Limited",
       "Symbol": "CYCL",
       "Status": "Active",
@@ -2456,7 +2376,7 @@
       "Website": "www.cycnlbsl.org.np"
     },
     {
-      "SN": "246",
+      "SN": "238",
       "Name": "River Falls Power Limited",
       "Symbol": "RFPL",
       "Status": "Active",
@@ -2466,7 +2386,7 @@
       "Website": "www.riverfallshydro.com.np"
     },
     {
-      "SN": "247",
+      "SN": "239",
       "Name": "Century Debenture 2088",
       "Symbol": "CCBD88",
       "Status": "Active",
@@ -2476,7 +2396,7 @@
       "Website": ""
     },
     {
-      "SN": "248",
+      "SN": "240",
       "Name": "Dordi Khola Jal Bidyut Company Limited",
       "Symbol": "DORDI",
       "Status": "Active",
@@ -2486,7 +2406,7 @@
       "Website": "www.dordikhola.com.np"
     },
     {
-      "SN": "249",
+      "SN": "241",
       "Name": "NIC Asia Flexi CAP Fund",
       "Symbol": "NICFC",
       "Status": "Active",
@@ -2496,7 +2416,7 @@
       "Website": "www.nicasiabank.com"
     },
     {
-      "SN": "250",
+      "SN": "242",
       "Name": "Kumari Dhanabriddhi Yojana",
       "Symbol": "KDBY",
       "Status": "Active",
@@ -2506,7 +2426,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "251",
+      "SN": "243",
       "Name": "Bindhyabasini Hydropower Development Company Limited",
       "Symbol": "BHDC",
       "Status": "Active",
@@ -2516,7 +2436,7 @@
       "Website": "https://bindhyabasinihydro.com.np"
     },
     {
-      "SN": "252",
+      "SN": "244",
       "Name": "Himalayan Hydropower Limited",
       "Symbol": "HHL",
       "Status": "Active",
@@ -2526,17 +2446,17 @@
       "Website": "www.hhpl.com.np"
     },
     {
-      "SN": "253",
+      "SN": "245",
       "Name": "10% Prime Debenture 2088",
       "Symbol": "PBD88",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "CS@pcbl.com.np",
+      "Email": "santosh.baral@pcbl.com.np",
       "Website": "www.primebank.com.np"
     },
     {
-      "SN": "254",
+      "SN": "246",
       "Name": "10.75% SBL Debenture 2089",
       "Symbol": "SBLD89",
       "Status": "Active",
@@ -2546,7 +2466,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "255",
+      "SN": "247",
       "Name": "Upper Hewakhola Hydropower Company Limited",
       "Symbol": "UHEWA",
       "Status": "Active",
@@ -2556,7 +2476,7 @@
       "Website": "upperhewahpc.com.np"
     },
     {
-      "SN": "256",
+      "SN": "248",
       "Name": "Swet-Ganga Hydropower & Construction Limited",
       "Symbol": "SGHC",
       "Status": "Active",
@@ -2566,7 +2486,7 @@
       "Website": "www.swetgangahydropower.com"
     },
     {
-      "SN": "257",
+      "SN": "249",
       "Name": "Mandakini Hydropower Limited",
       "Symbol": "MHL",
       "Status": "Active",
@@ -2576,7 +2496,7 @@
       "Website": "www.mandakinihydro.com.np"
     },
     {
-      "SN": "258",
+      "SN": "250",
       "Name": "Upper Solu Hydro Electric Company Limited",
       "Symbol": "USHEC",
       "Status": "Active",
@@ -2586,7 +2506,7 @@
       "Website": "www.ushec.com.np"
     },
     {
-      "SN": "259",
+      "SN": "251",
       "Name": "NMB Energy Bond 4% - 2093/94",
       "Symbol": "NMBUR93/94",
       "Status": "Active",
@@ -2596,7 +2516,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "260",
+      "SN": "252",
       "Name": "Global IME Balanced Fund-1",
       "Symbol": "GIBF1",
       "Status": "Active",
@@ -2606,7 +2526,7 @@
       "Website": "www.globalimecapital.com"
     },
     {
-      "SN": "261",
+      "SN": "253",
       "Name": "Rapti Hydro And General Construction Limited",
       "Symbol": "RHGCL",
       "Status": "Active",
@@ -2616,17 +2536,17 @@
       "Website": "www.raptihydro.com.np"
     },
     {
-      "SN": "262",
+      "SN": "254",
       "Name": "10.25% Sanima Debenture 2089",
       "Symbol": "SBD89",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "RUDRA@sanimabank.com",
+      "Email": "sanima@sanimabank.com",
       "Website": "www.sanimabank.com"
     },
     {
-      "SN": "263",
+      "SN": "255",
       "Name": "10.25% Nepal SBI Bank Debenture 2083",
       "Symbol": "SBID83",
       "Status": "Active",
@@ -2636,17 +2556,17 @@
       "Website": "https://nsbl.statebank"
     },
     {
-      "SN": "264",
+      "SN": "256",
       "Name": "10.15% Prime Debenture 2084",
       "Symbol": "PBD84",
       "Status": "Active",
       "Sector": "Commercial Banks",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "CS@pcbl.com.np",
+      "Email": "santosh.baral@pcbl.com.np",
       "Website": "www.primebank.com.np"
     },
     {
-      "SN": "265",
+      "SN": "257",
       "Name": "Aviyan Laghubitta Bittiya Sanstha Limited",
       "Symbol": "AVYAN",
       "Status": "Active",
@@ -2656,7 +2576,7 @@
       "Website": "https://www.aviyanlaghubitta.com/"
     },
     {
-      "SN": "266",
+      "SN": "258",
       "Name": "10.50% Everest Bank Limited Debenture 2085",
       "Symbol": "EBLD85",
       "Status": "Active",
@@ -2666,17 +2586,17 @@
       "Website": "www.everestbankltd.com"
     },
     {
-      "SN": "267",
+      "SN": "259",
       "Name": "Sayapatri Hydropower Limited",
       "Symbol": "SPHL",
       "Status": "Active",
       "Sector": "Hydro Power",
       "Instrument": "Equity",
-      "Email": "info@sayapatrihydropower.com",
-      "Website": "www.sayapatrihydropower.com"
+      "Email": "sayapatrihydropowerlimited@gmail.com",
+      "Website": "www.sayapatrihydropowerlimited.com"
     },
     {
-      "SN": "268",
+      "SN": "260",
       "Name": "People's Power Limited",
       "Symbol": "PPL",
       "Status": "Active",
@@ -2686,7 +2606,7 @@
       "Website": "www.peoplespower.com.np"
     },
     {
-      "SN": "269",
+      "SN": "261",
       "Name": "Dhaulagiri Laghubitta Bittiya Sanstha Limited",
       "Symbol": "DLBS",
       "Status": "Active",
@@ -2696,7 +2616,7 @@
       "Website": "www.dhaulagiribank.com"
     },
     {
-      "SN": "270",
+      "SN": "262",
       "Name": "NMB Sulav Investment Fund - 2",
       "Symbol": "NSIF2",
       "Status": "Active",
@@ -2706,7 +2626,7 @@
       "Website": "www.nmbcl.com.np"
     },
     {
-      "SN": "271",
+      "SN": "263",
       "Name": "Sikles Hydropower Limited",
       "Symbol": "SIKLES",
       "Status": "Active",
@@ -2716,7 +2636,7 @@
       "Website": "www.sikleshydro.com.np"
     },
     {
-      "SN": "272",
+      "SN": "264",
       "Name": "11% KBL Debenture 2089",
       "Symbol": "KBLD89",
       "Status": "Active",
@@ -2726,7 +2646,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "273",
+      "SN": "265",
       "Name": "Eastern Hydropower Limited",
       "Symbol": "EHPL",
       "Status": "Active",
@@ -2736,7 +2656,7 @@
       "Website": "www.ehpl.com.np"
     },
     {
-      "SN": "274",
+      "SN": "266",
       "Name": "Shrijanshil Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SHLB",
       "Status": "Active",
@@ -2746,7 +2666,7 @@
       "Website": "www.shrijanshil.org"
     },
     {
-      "SN": "275",
+      "SN": "267",
       "Name": "Peoples Hydropower Company Limited",
       "Symbol": "PHCL",
       "Status": "Active",
@@ -2756,7 +2676,7 @@
       "Website": "https://peopleshydro.com.np/"
     },
     {
-      "SN": "276",
+      "SN": "268",
       "Name": "Barahi Hydropower Public Limited",
       "Symbol": "BHPL",
       "Status": "Active",
@@ -2766,7 +2686,7 @@
       "Website": "www.barahihydropower.com.np"
     },
     {
-      "SN": "277",
+      "SN": "269",
       "Name": "BOK Debenture 2086 \"KA\"",
       "Symbol": "BOKD86KA",
       "Status": "Active",
@@ -2776,7 +2696,7 @@
       "Website": ""
     },
     {
-      "SN": "278",
+      "SN": "270",
       "Name": "Himalayan Bank Limited Bond, 2086",
       "Symbol": "HBLD86",
       "Status": "Active",
@@ -2786,7 +2706,7 @@
       "Website": "https://www.himalayanbank.com"
     },
     {
-      "SN": "279",
+      "SN": "271",
       "Name": "NIBL Growth Fund",
       "Symbol": "NIBLGF",
       "Status": "Active",
@@ -2796,7 +2716,7 @@
       "Website": "www.niblcapital.com"
     },
     {
-      "SN": "280",
+      "SN": "272",
       "Name": "Sanima Growth Fund",
       "Symbol": "SAGF",
       "Status": "Active",
@@ -2806,7 +2726,7 @@
       "Website": "www.sanima.capital"
     },
     {
-      "SN": "281",
+      "SN": "273",
       "Name": "Unique Nepal Laghubitta Bittiya Sanstha Limited",
       "Symbol": "UNLB",
       "Status": "Active",
@@ -2816,17 +2736,17 @@
       "Website": "https://uniquenepalmicrofinance.com.np"
     },
     {
-      "SN": "282",
+      "SN": "274",
       "Name": "NIFRA Uraj Rinpatra7%-2085/86",
       "Symbol": "NIFRAUR85/86",
       "Status": "Active",
       "Sector": "Investment",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "iswor.gautam@nifrabank.com",
+      "Email": "jeeva.sapkota@nifrabank.com",
       "Website": "https://www.nifrabank.com"
     },
     {
-      "SN": "283",
+      "SN": "275",
       "Name": "Super Madi Hydropower Limited",
       "Symbol": "SMHL",
       "Status": "Active",
@@ -2836,7 +2756,7 @@
       "Website": "www.supermadihydro.com.np"
     },
     {
-      "SN": "284",
+      "SN": "276",
       "Name": "Shuvam Power Limited",
       "Symbol": "SPL",
       "Status": "Active",
@@ -2846,7 +2766,7 @@
       "Website": "www.shuvamhydro.com.np"
     },
     {
-      "SN": "285",
+      "SN": "277",
       "Name": "Super Mai Hydropower Limited",
       "Symbol": "SMH",
       "Status": "Active",
@@ -2856,7 +2776,7 @@
       "Website": "www.supermaihydro.com.np"
     },
     {
-      "SN": "286",
+      "SN": "278",
       "Name": "Maya Khola Hydropower Company Limited",
       "Symbol": "MKHC",
       "Status": "Active",
@@ -2866,7 +2786,7 @@
       "Website": "www.mkhpcl.com.np"
     },
     {
-      "SN": "287",
+      "SN": "279",
       "Name": "Asian Hydropower Limited",
       "Symbol": "AHL",
       "Status": "Active",
@@ -2876,7 +2796,7 @@
       "Website": "https://asianhydro.com.np/"
     },
     {
-      "SN": "288",
+      "SN": "280",
       "Name": "Kalinchowk Darshan Limited",
       "Symbol": "KDL",
       "Status": "Active",
@@ -2886,7 +2806,7 @@
       "Website": "www.kalinchowkdarshan.com.np"
     },
     {
-      "SN": "289",
+      "SN": "281",
       "Name": "Everest Bank Limited Energy Bond, 2089",
       "Symbol": "EBLEB89",
       "Status": "Active",
@@ -2896,7 +2816,7 @@
       "Website": "www.everestbankltd.com"
     },
     {
-      "SN": "290",
+      "SN": "282",
       "Name": "Sunrise Focused Equity Fund",
       "Symbol": "SFEF",
       "Status": "Active",
@@ -2906,7 +2826,7 @@
       "Website": "www.sunrisecapital.com.np"
     },
     {
-      "SN": "291",
+      "SN": "283",
       "Name": "Sanima Middle Tamor Hydropower Limited",
       "Symbol": "TAMOR",
       "Status": "Active",
@@ -2916,7 +2836,7 @@
       "Website": "https://middletamor.com/"
     },
     {
-      "SN": "292",
+      "SN": "284",
       "Name": "Molung Hydropower Company Limited",
       "Symbol": "MHCL",
       "Status": "Active",
@@ -2926,7 +2846,7 @@
       "Website": "www.molunghydropwer.com.np"
     },
     {
-      "SN": "293",
+      "SN": "285",
       "Name": "Sagarmatha Jalabidhyut Company Limited",
       "Symbol": "SMJC",
       "Status": "Active",
@@ -2936,7 +2856,7 @@
       "Website": "https://sagarmathajbc.com.np"
     },
     {
-      "SN": "294",
+      "SN": "286",
       "Name": "Aatmanirbhar Laghubitta Bittiya Sanstha Limited",
       "Symbol": "ANLB",
       "Status": "Active",
@@ -2946,7 +2866,7 @@
       "Website": "https://aatmanirbhar.com.np"
     },
     {
-      "SN": "295",
+      "SN": "287",
       "Name": "Makar Jitumaya Suri Hydropower Limited",
       "Symbol": "MAKAR",
       "Status": "Active",
@@ -2956,7 +2876,7 @@
       "Website": "www.mjshydropower.com.np"
     },
     {
-      "SN": "296",
+      "SN": "288",
       "Name": "Mai Khola Hydropower Limited",
       "Symbol": "MKHL",
       "Status": "Active",
@@ -2966,7 +2886,7 @@
       "Website": "https://maikholahydropower.com.np"
     },
     {
-      "SN": "297",
+      "SN": "289",
       "Name": "Global IME Bank Debenture, 2084/85",
       "Symbol": "GBILD84/85",
       "Status": "Active",
@@ -2976,7 +2896,7 @@
       "Website": "http://www.globalimebank.com"
     },
     {
-      "SN": "298",
+      "SN": "290",
       "Name": "Dolti Power Company Limited",
       "Symbol": "DOLTI",
       "Status": "Active",
@@ -2986,7 +2906,7 @@
       "Website": "www.doltipower.org.np"
     },
     {
-      "SN": "299",
+      "SN": "291",
       "Name": "Bhugol Energy Development Company Limited",
       "Symbol": "BEDC",
       "Status": "Active",
@@ -2996,7 +2916,7 @@
       "Website": "www.bedc.com.np"
     },
     {
-      "SN": "300",
+      "SN": "292",
       "Name": "City Hotel Limited",
       "Symbol": "CITY",
       "Status": "Active",
@@ -3006,7 +2926,7 @@
       "Website": "https://cityhotel.com.np/"
     },
     {
-      "SN": "301",
+      "SN": "293",
       "Name": "Prabhu Smart Fund",
       "Symbol": "PRSF",
       "Status": "Active",
@@ -3016,7 +2936,7 @@
       "Website": "www.prabhucapital.com"
     },
     {
-      "SN": "302",
+      "SN": "294",
       "Name": "Menchhiyam Hydropower Limited",
       "Symbol": "MCHL",
       "Status": "Active",
@@ -3026,7 +2946,7 @@
       "Website": "www.menchhiyamhydropower.com"
     },
     {
-      "SN": "303",
+      "SN": "295",
       "Name": "Ingwa Hydropower Limited",
       "Symbol": "IHL",
       "Status": "Active",
@@ -3036,7 +2956,7 @@
       "Website": "www.ingwahydropowerltd.com.np"
     },
     {
-      "SN": "304",
+      "SN": "296",
       "Name": "10.30% Standard Chartered Bank Limited Debenture",
       "Symbol": "SCBD",
       "Status": "Active",
@@ -3046,7 +2966,7 @@
       "Website": "www.sc.com/np"
     },
     {
-      "SN": "305",
+      "SN": "297",
       "Name": "RBB Mutual Fund 2",
       "Symbol": "RMF2",
       "Status": "Active",
@@ -3056,7 +2976,7 @@
       "Website": "www.rbbmbl.com.np"
     },
     {
-      "SN": "306",
+      "SN": "298",
       "Name": "Modi Energy Limited",
       "Symbol": "MEL",
       "Status": "Active",
@@ -3066,7 +2986,7 @@
       "Website": "www.modihydro.com"
     },
     {
-      "SN": "307",
+      "SN": "299",
       "Name": "NMB Debenture 10.75%-2089/90",
       "Symbol": "NMBD89/90",
       "Status": "Active",
@@ -3076,7 +2996,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "308",
+      "SN": "300",
       "Name": "Rawa Energy Development Limited",
       "Symbol": "RAWA",
       "Status": "Active",
@@ -3086,7 +3006,7 @@
       "Website": "www.rawaenergy.com.np"
     },
     {
-      "SN": "309",
+      "SN": "301",
       "Name": "Siddhartha Investment Growth Scheme 3",
       "Symbol": "SIGS3",
       "Status": "Active",
@@ -3096,7 +3016,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "310",
+      "SN": "302",
       "Name": "Nepal Republic Media Limited",
       "Symbol": "NRM",
       "Status": "Active",
@@ -3106,7 +3026,7 @@
       "Website": "www.nepalrepublicmedia.com"
     },
     {
-      "SN": "311",
+      "SN": "303",
       "Name": "IME Life Insurance Company Limited",
       "Symbol": "ILI",
       "Status": "Active",
@@ -3116,7 +3036,7 @@
       "Website": "www.imelifeinsurance.com"
     },
     {
-      "SN": "312",
+      "SN": "304",
       "Name": "Citizens Super 30 Mutual Fund",
       "Symbol": "C30MF",
       "Status": "Active",
@@ -3126,7 +3046,7 @@
       "Website": "www.ctznbank.com"
     },
     {
-      "SN": "313",
+      "SN": "305",
       "Name": "Upper Syange Hydropower Limited",
       "Symbol": "USHL",
       "Status": "Active",
@@ -3136,7 +3056,7 @@
       "Website": "www.uppersyange.com"
     },
     {
-      "SN": "314",
+      "SN": "306",
       "Name": "Ghorahi Cement Industry Limited",
       "Symbol": "GCIL",
       "Status": "Active",
@@ -3146,7 +3066,7 @@
       "Website": "www.ghorahicement.com.np"
     },
     {
-      "SN": "315",
+      "SN": "307",
       "Name": "Three Star Hydropower Limited",
       "Symbol": "TSHL",
       "Status": "Active",
@@ -3156,7 +3076,7 @@
       "Website": "threestarhydro.com"
     },
     {
-      "SN": "316",
+      "SN": "308",
       "Name": "11% Mahalaxmi Debenture 2089",
       "Symbol": "MLBLD89",
       "Status": "Active",
@@ -3166,7 +3086,7 @@
       "Website": "http://www.mahalaxmibank.com"
     },
     {
-      "SN": "317",
+      "SN": "309",
       "Name": "Kutheli Bukhari Small Hydropower Limited",
       "Symbol": "KBSH",
       "Status": "Active",
@@ -3176,7 +3096,7 @@
       "Website": "kuthelihydropower.com.np"
     },
     {
-      "SN": "318",
+      "SN": "310",
       "Name": "11% L.B.B.L. Debenture 2089",
       "Symbol": "LBBLD89",
       "Status": "Active",
@@ -3186,7 +3106,7 @@
       "Website": "www.lumbinibikasbank.com"
     },
     {
-      "SN": "319",
+      "SN": "311",
       "Name": "Laxmi Value Fund 2",
       "Symbol": "LVF2",
       "Status": "Active",
@@ -3196,7 +3116,7 @@
       "Website": "www.laxmisunrise.com"
     },
     {
-      "SN": "320",
+      "SN": "312",
       "Name": "Reliable Nepal Life Insurance Limited",
       "Symbol": "RNLI",
       "Status": "Active",
@@ -3206,7 +3126,7 @@
       "Website": "https://reliablelife.com.np"
     },
     {
-      "SN": "321",
+      "SN": "313",
       "Name": "Sun Nepal Life Insurance Company Limited",
       "Symbol": "SNLI",
       "Status": "Active",
@@ -3216,7 +3136,7 @@
       "Website": "https://www.snlic.com.np/"
     },
     {
-      "SN": "322",
+      "SN": "314",
       "Name": "Manakamana Engineering Hydropower Limited",
       "Symbol": "MEHL",
       "Status": "Active",
@@ -3226,7 +3146,7 @@
       "Website": "www.hydromanakamana.com.np"
     },
     {
-      "SN": "323",
+      "SN": "315",
       "Name": "Upper Lohore Khola Hydropower Company Limited",
       "Symbol": "ULHC",
       "Status": "Active",
@@ -3236,7 +3156,7 @@
       "Website": "www.ulkhp.com"
     },
     {
-      "SN": "324",
+      "SN": "316",
       "Name": "Citizen Life Insurance Company Limited",
       "Symbol": "CLI",
       "Status": "Active",
@@ -3246,7 +3166,7 @@
       "Website": "www.citizenlifenepal.com"
     },
     {
-      "SN": "325",
+      "SN": "317",
       "Name": "9% Nepal SBI Bank Rinpatra 2089",
       "Symbol": "SBID89",
       "Status": "Active",
@@ -3256,7 +3176,7 @@
       "Website": "https://nsbl.statebank"
     },
     {
-      "SN": "326",
+      "SN": "318",
       "Name": "Mandu Hydropower Limited",
       "Symbol": "MANDU",
       "Status": "Active",
@@ -3266,7 +3186,7 @@
       "Website": "www.manduhydropower.com"
     },
     {
-      "SN": "327",
+      "SN": "319",
       "Name": "Hathway Investment Nepal Limited",
       "Symbol": "HATHY",
       "Status": "Active",
@@ -3276,7 +3196,7 @@
       "Website": "https://www.hathwaynepal.com.np/"
     },
     {
-      "SN": "328",
+      "SN": "320",
       "Name": "Bhagawati Hydropower Development Company Limited",
       "Symbol": "BGWT",
       "Status": "Active",
@@ -3286,7 +3206,7 @@
       "Website": "www.bhagawatihydro.com.np"
     },
     {
-      "SN": "329",
+      "SN": "321",
       "Name": "Mid Solu Hydropower Limited",
       "Symbol": "MSHL",
       "Status": "Active",
@@ -3296,17 +3216,17 @@
       "Website": "https://midsoluhydropower.com.np/"
     },
     {
-      "SN": "330",
+      "SN": "322",
       "Name": "Sonapur Minerals And Oil Limited",
       "Symbol": "SONA",
       "Status": "Active",
       "Sector": "Manufacturing And Processing",
       "Instrument": "Equity",
-      "Email": "finance@sonacement.com",
+      "Email": "cfo@sonacement.com",
       "Website": "www.sonacement.com"
     },
     {
-      "SN": "331",
+      "SN": "323",
       "Name": "Mathillo Mailun Khola Jalvidhyut Limited",
       "Symbol": "MMKJL",
       "Status": "Active",
@@ -3316,7 +3236,7 @@
       "Website": "sanimamailung.com"
     },
     {
-      "SN": "332",
+      "SN": "324",
       "Name": "Trishuli Jal Vidhyut Company Limited",
       "Symbol": "TVCL",
       "Status": "Active",
@@ -3326,7 +3246,7 @@
       "Website": ""
     },
     {
-      "SN": "333",
+      "SN": "325",
       "Name": "10% KBL Debenture 2090",
       "Symbol": "KBLD90",
       "Status": "Active",
@@ -3336,7 +3256,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "334",
+      "SN": "326",
       "Name": "Himalayan 80-20",
       "Symbol": "H8020",
       "Status": "Active",
@@ -3346,7 +3266,7 @@
       "Website": "https://www.himalayanbank.com"
     },
     {
-      "SN": "335",
+      "SN": "327",
       "Name": "Vision Lumbini Urja Company Limited",
       "Symbol": "VLUCL",
       "Status": "Active",
@@ -3356,7 +3276,7 @@
       "Website": "www.visionlumbiniurja.com"
     },
     {
-      "SN": "336",
+      "SN": "328",
       "Name": "Muktinath Krishi Company Limited",
       "Symbol": "MKCL",
       "Status": "Active",
@@ -3366,7 +3286,7 @@
       "Website": "www.muktinathkrishi.com"
     },
     {
-      "SN": "337",
+      "SN": "329",
       "Name": "10% Citizens Bank Debenture 2090",
       "Symbol": "CIZBD90",
       "Status": "Active",
@@ -3376,7 +3296,7 @@
       "Website": "www.ctznbank.com"
     },
     {
-      "SN": "338",
+      "SN": "330",
       "Name": "Chirkhwa Hydropower Limited",
       "Symbol": "CKHL",
       "Status": "Active",
@@ -3386,7 +3306,7 @@
       "Website": "www.chirkhwahpl.com"
     },
     {
-      "SN": "339",
+      "SN": "331",
       "Name": "Nepal Warehousing Company Limited",
       "Symbol": "NWCL",
       "Status": "Active",
@@ -3396,7 +3316,7 @@
       "Website": "www.nwcl.com.np"
     },
     {
-      "SN": "340",
+      "SN": "332",
       "Name": "Himalayan Reinsurance Limited",
       "Symbol": "HRL",
       "Status": "Active",
@@ -3406,7 +3326,7 @@
       "Website": "www.himalayanre.com"
     },
     {
-      "SN": "341",
+      "SN": "333",
       "Name": "NIC ASIA Growth Fund-2",
       "Symbol": "NICGF2",
       "Status": "Active",
@@ -3416,7 +3336,7 @@
       "Website": "www.nicasiabank.com"
     },
     {
-      "SN": "342",
+      "SN": "334",
       "Name": "9% Nabil Debenture 2087",
       "Symbol": "NABILD87",
       "Status": "Active",
@@ -3426,7 +3346,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "343",
+      "SN": "335",
       "Name": "Kumari Sabal Yojana",
       "Symbol": "KSY",
       "Status": "Active",
@@ -3436,7 +3356,7 @@
       "Website": "http://www.kumaribank.com"
     },
     {
-      "SN": "344",
+      "SN": "336",
       "Name": "Sarbottam Cement Limited",
       "Symbol": "SARBTM",
       "Status": "Active",
@@ -3446,7 +3366,7 @@
       "Website": "www.sarbottamcement.com"
     },
     {
-      "SN": "345",
+      "SN": "337",
       "Name": "10% NIMB Debenture 2090",
       "Symbol": "NIMBD90",
       "Status": "Active",
@@ -3456,7 +3376,7 @@
       "Website": "http://www.nimb.com.np"
     },
     {
-      "SN": "346",
+      "SN": "338",
       "Name": "NIBL Stable Fund",
       "Symbol": "NIBLSTF",
       "Status": "Active",
@@ -3466,7 +3386,7 @@
       "Website": "http://www.nimb.com.np"
     },
     {
-      "SN": "347",
+      "SN": "339",
       "Name": "Muktinath Mutual Fund 1",
       "Symbol": "MNMF1",
       "Status": "Active",
@@ -3476,7 +3396,7 @@
       "Website": ""
     },
     {
-      "SN": "348",
+      "SN": "340",
       "Name": "Guardian Micro Life Insurance Limited",
       "Symbol": "GMLI",
       "Status": "Active",
@@ -3486,7 +3406,7 @@
       "Website": "www.gmli.com.np"
     },
     {
-      "SN": "349",
+      "SN": "341",
       "Name": "Garima Samriddhi Yojana",
       "Symbol": "GSY",
       "Status": "Active",
@@ -3496,7 +3416,7 @@
       "Website": "www.garimabank.com.np"
     },
     {
-      "SN": "350",
+      "SN": "342",
       "Name": "9% ICFC Finance Limited Debenture 2088",
       "Symbol": "ICFCD88",
       "Status": "Active",
@@ -3506,7 +3426,7 @@
       "Website": "www.icfc.com.np"
     },
     {
-      "SN": "351",
+      "SN": "343",
       "Name": "Nepal Micro Insurance Company Limited",
       "Symbol": "NMIC",
       "Status": "Active",
@@ -3516,7 +3436,7 @@
       "Website": "www.nepalmicro.com"
     },
     {
-      "SN": "352",
+      "SN": "344",
       "Name": "Crest Micro Life Insurance Limited",
       "Symbol": "CREST",
       "Status": "Active",
@@ -3526,7 +3446,7 @@
       "Website": "www.cmli.com.np"
     },
     {
-      "SN": "353",
+      "SN": "345",
       "Name": "NMB Hybrid Fund L- II",
       "Symbol": "NMBHF2",
       "Status": "Active",
@@ -3536,7 +3456,7 @@
       "Website": "http://www.nmb.com.np"
     },
     {
-      "SN": "354",
+      "SN": "346",
       "Name": "Everest Bank Limited Debenture 2091",
       "Symbol": "EBLD91",
       "Status": "Active",
@@ -3546,7 +3466,7 @@
       "Website": "www.everestbankltd.com"
     },
     {
-      "SN": "355",
+      "SN": "347",
       "Name": "Om Megashree Pharmaceuticals Limited",
       "Symbol": "OMPL",
       "Status": "Active",
@@ -3556,7 +3476,7 @@
       "Website": "www.ommegashreepharmaceuticals.com"
     },
     {
-      "SN": "356",
+      "SN": "348",
       "Name": "MBL Equity Fund",
       "Symbol": "MBLEF",
       "Status": "Active",
@@ -3566,7 +3486,7 @@
       "Website": "http://www.machbank.com"
     },
     {
-      "SN": "357",
+      "SN": "349",
       "Name": "Pure Energy Limited",
       "Symbol": "PURE",
       "Status": "Active",
@@ -3576,7 +3496,7 @@
       "Website": "https://pureenergynepal.com/"
     },
     {
-      "SN": "358",
+      "SN": "350",
       "Name": "Reliable Samriddhi Yojana",
       "Symbol": "RSY",
       "Status": "Active",
@@ -3586,17 +3506,17 @@
       "Website": "https://reliablelife.com.np"
     },
     {
-      "SN": "359",
+      "SN": "351",
       "Name": "Nifra Green Energy Debenture 6% - 2088/89",
       "Symbol": "NIFRAGED",
       "Status": "Active",
       "Sector": "Investment",
       "Instrument": "Non-Convertible Debentures",
-      "Email": "iswor.gautam@nifrabank.com",
+      "Email": "jeeva.sapkota@nifrabank.com",
       "Website": "https://www.nifrabank.com"
     },
     {
-      "SN": "360",
+      "SN": "352",
       "Name": "Trade Tower Limited",
       "Symbol": "TTL",
       "Status": "Active",
@@ -3606,7 +3526,7 @@
       "Website": ""
     },
     {
-      "SN": "361",
+      "SN": "353",
       "Name": "Sanvi Energy Limited",
       "Symbol": "SANVI",
       "Status": "Active",
@@ -3616,7 +3536,7 @@
       "Website": "www.sanvienergy.com"
     },
     {
-      "SN": "362",
+      "SN": "354",
       "Name": "7% RBBL Debenture 2088",
       "Symbol": "RBBD2088",
       "Status": "Active",
@@ -3626,7 +3546,7 @@
       "Website": "www.rbb.com.np"
     },
     {
-      "SN": "363",
+      "SN": "355",
       "Name": "7% NIC ASIA Debenture 2091",
       "Symbol": "NICAD2091",
       "Status": "Active",
@@ -3636,7 +3556,7 @@
       "Website": "www.nicasiabank.com"
     },
     {
-      "SN": "364",
+      "SN": "356",
       "Name": "Bikash Hydropower Company Limited",
       "Symbol": "BHCL",
       "Status": "Active",
@@ -3646,7 +3566,7 @@
       "Website": "www.bikashhydro.com.np"
     },
     {
-      "SN": "365",
+      "SN": "357",
       "Name": "Global IME Sammunat Yojana -2",
       "Symbol": "GBIMESY2",
       "Status": "Active",
@@ -3656,7 +3576,7 @@
       "Website": "http://www.globalimebank.com"
     },
     {
-      "SN": "366",
+      "SN": "358",
       "Name": "Him Star Urja Company Limited",
       "Symbol": "HIMSTAR",
       "Status": "Active",
@@ -3666,7 +3586,7 @@
       "Website": "www.urjahimsta.com.np"
     },
     {
-      "SN": "367",
+      "SN": "359",
       "Name": "7.25% SBL Debenture 2091",
       "Symbol": "SBLD2091",
       "Status": "Active",
@@ -3676,7 +3596,7 @@
       "Website": "www.siddharthabank.com"
     },
     {
-      "SN": "368",
+      "SN": "360",
       "Name": "Shine Resunga Debenture",
       "Symbol": "SHINED",
       "Status": "Active",
@@ -3686,7 +3606,7 @@
       "Website": "https://srdb.com.np/"
     },
     {
-      "SN": "369",
+      "SN": "361",
       "Name": "Mabilung Energy Limited",
       "Symbol": "MABEL",
       "Status": "Active",
@@ -3696,7 +3616,7 @@
       "Website": "www.mabilung.com"
     },
     {
-      "SN": "370",
+      "SN": "362",
       "Name": "7% Nepal SBI Bank Debenture 2090",
       "Symbol": "SBID2090",
       "Status": "Active",
@@ -3706,7 +3626,7 @@
       "Website": "https://nsbl.statebank"
     },
     {
-      "SN": "371",
+      "SN": "363",
       "Name": "HLI Large Cap Fund",
       "Symbol": "HLICF",
       "Status": "Active",
@@ -3716,7 +3636,7 @@
       "Website": ""
     },
     {
-      "SN": "372",
+      "SN": "364",
       "Name": "Daramkhola Hydro Energy Limited",
       "Symbol": "DHEL",
       "Status": "Active",
@@ -3726,7 +3646,7 @@
       "Website": "https://daramkholahydro.com"
     },
     {
-      "SN": "373",
+      "SN": "365",
       "Name": "Sagar Distillery Limited",
       "Symbol": "SAGAR",
       "Status": "Active",
@@ -3736,7 +3656,7 @@
       "Website": "www.sagardistilleries.com"
     },
     {
-      "SN": "374",
+      "SN": "366",
       "Name": "Swastik Laghubitta Bittiya Sanstha Limited",
       "Symbol": "SWASTIK",
       "Status": "Active",
@@ -3746,7 +3666,7 @@
       "Website": "www.swastikmicrofinance.com"
     },
     {
-      "SN": "375",
+      "SN": "367",
       "Name": "Bungal Hydro Limited",
       "Symbol": "BUNGAL",
       "Status": "Active",
@@ -3756,7 +3676,7 @@
       "Website": "bungalhydro.com.np"
     },
     {
-      "SN": "376",
+      "SN": "368",
       "Name": "Bandipur Cablecar and Tourism Limited",
       "Symbol": "BANDIPUR",
       "Status": "Active",
@@ -3766,7 +3686,7 @@
       "Website": "www.bandipurhill.com"
     },
     {
-      "SN": "377",
+      "SN": "369",
       "Name": "7% Nabil Debenture 2089",
       "Symbol": "NABILD2089",
       "Status": "Active",
@@ -3776,7 +3696,7 @@
       "Website": "www.nabilbank.com"
     },
     {
-      "SN": "378",
+      "SN": "370",
       "Name": "Jhapa Energy Limited",
       "Symbol": "JHAPA",
       "Status": "Active",
@@ -3786,7 +3706,7 @@
       "Website": "https://jhapaenergy.com.np/"
     },
     {
-      "SN": "379",
+      "SN": "371",
       "Name": "Shreenagar Agritech Industries Limited",
       "Symbol": "SAIL",
       "Status": "Active",
@@ -3796,7 +3716,7 @@
       "Website": "www.safnepal.com"
     },
     {
-      "SN": "380",
+      "SN": "372",
       "Name": "RBB Focus 40",
       "Symbol": "RBBF40",
       "Status": "Active",
@@ -3806,7 +3726,7 @@
       "Website": "www.rbbmbl.com.np"
     },
     {
-      "SN": "381",
+      "SN": "373",
       "Name": "SY Panel Nepal Limited",
       "Symbol": "SYPNL",
       "Status": "Active",
@@ -3816,7 +3736,7 @@
       "Website": "https://synepal.com/about.php"
     },
     {
-      "SN": "382",
+      "SN": "374",
       "Name": "Citizens Santulit Yojana",
       "Symbol": "CSY",
       "Status": "Active",
@@ -3826,7 +3746,7 @@
       "Website": "www.ctznbank.com"
     },
     {
-      "SN": "383",
+      "SN": "375",
       "Name": "Salapa Bikas Bank Limited",
       "Symbol": "SABBL",
       "Status": "Active",
@@ -3836,7 +3756,7 @@
       "Website": "www.salapabikasbank.com.np"
     },
     {
-      "SN": "384",
+      "SN": "376",
       "Name": "Reliance Spinning Mills Limited",
       "Symbol": "RSML",
       "Status": "Active",
@@ -3844,6 +3764,376 @@
       "Instrument": "Equity",
       "Email": "info@reliancespinningnepal.com",
       "Website": "https://www.reliancespinningnepal.com/"
+    },
+    {
+      "SN": "377",
+      "Name": "Hotel Forest Inn Limited",
+      "Symbol": "HFIN",
+      "Status": "Active",
+      "Sector": "Hotels And Tourism",
+      "Instrument": "Equity",
+      "Email": "legal.hfin@gmail.com",
+      "Website": "https://hotelforestinn.com.np/"
+    },
+    {
+      "SN": "378",
+      "Name": "Solu Hydropower Limited",
+      "Symbol": "SOHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@soluhydro.com",
+      "Website": "www.soluhydro.com"
+    },
+    {
+      "SN": "379",
+      "Name": "Nepal Life Samriddhi Lagani Yojana",
+      "Symbol": "NSY",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "info@nepallife.com.np",
+      "Website": "www.nepallife.com.np"
+    },
+    {
+      "SN": "380",
+      "Name": "Bhujung Hydropower Limited",
+      "Symbol": "BJHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "bhujung.hydro@gmail.com",
+      "Website": ""
+    },
+    {
+      "SN": "381",
+      "Name": "Super Khudi Hydropower Limited",
+      "Symbol": "SKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@superkhudi.com.np",
+      "Website": "www.superkhudi.com.np"
+    },
+    {
+      "SN": "382",
+      "Name": "Ridge Line Energy Limited",
+      "Symbol": "RLEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@ridgeline.com.np",
+      "Website": "www.ridgeline.com.np"
+    },
+    {
+      "SN": "383",
+      "Name": "Suryakunda Hydro Electric Limited",
+      "Symbol": "SKHEL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@suryakundahydro.com.np",
+      "Website": "www.suryakundahydro.com.np"
+    },
+    {
+      "SN": "384",
+      "Name": "Nabil 8% Perpetual Non Cumulative Preference Share",
+      "Symbol": "NABILPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "company.affairs@nabilbank.com",
+      "Website": "www.nabilbank.com"
+    },
+    {
+      "SN": "385",
+      "Name": "8% ICFC Finance Limited Debenture 2089",
+      "Symbol": "ICFCD89",
+      "Status": "Active",
+      "Sector": "Finance",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "nepsereport@icfcbank.com",
+      "Website": "www.icfc.com.np"
+    },
+    {
+      "SN": "386",
+      "Name": "KSBBL 9% Perpetual Non Cumulative Preference Share",
+      "Symbol": "KSBBLPNP",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Preference Shares",
+      "Email": "pranay.tuladhar@kamanasewabank.com",
+      "Website": "https://www.kamanasewabank.com/"
+    },
+    {
+      "SN": "387",
+      "Name": "Shikhar power Development Limited",
+      "Symbol": "SIPD",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "shikhar.power71@gmail.com",
+      "Website": "shikharpower.com.np"
+    },
+    {
+      "SN": "388",
+      "Name": "Palpa Cement Industries Limited",
+      "Symbol": "PCIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@rmcnepal.com",
+      "Website": "www.tansencement.com"
+    },
+    {
+      "SN": "389",
+      "Name": "SBL 8.25% Perpetual Non Cumulative Preference Share",
+      "Symbol": "SBLPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "SN": "390",
+      "Name": "NMB Perpetual Non Cumulative Preference Share-2081/82-8.25%",
+      "Symbol": "NMBPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "pramod.dahal@nmb.com.np",
+      "Website": "http://www.nmb.com.np"
+    },
+    {
+      "SN": "391",
+      "Name": "8.25% Sanima Perpetual Non Cumulative Preference Share",
+      "Symbol": "SANIMAPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "SN": "392",
+      "Name": "Kalinchock Hydropower Limited",
+      "Symbol": "KHPL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "kalinchwokhydro@gmail.com",
+      "Website": "http://khpl.com.np"
+    },
+    {
+      "SN": "393",
+      "Name": "8.25% Machhapuchchhre Perpetual Non Cumulative Preference Share",
+      "Symbol": "MBLPNP",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Preference Shares",
+      "Email": "machbank@mbl.com.np",
+      "Website": "http://www.machbank.com"
+    },
+    {
+      "SN": "394",
+      "Name": "Sopan Pharmaceuticals Limited",
+      "Symbol": "SOPL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "info@sopanpharma.com",
+      "Website": "www.sopanpharma.com"
+    },
+    {
+      "SN": "395",
+      "Name": "Appolo Hydropower Limited",
+      "Symbol": "APHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "buku.khola@gmail.com",
+      "Website": "www.appolohydro.com"
+    },
+    {
+      "SN": "396",
+      "Name": "Yambaling Hydropower Limited",
+      "Symbol": "YMHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "yambaling@gmail.com",
+      "Website": "https://yambalinghydropower.com.np"
+    },
+    {
+      "SN": "397",
+      "Name": "Taksar Pikhuwa Khola Hydropower Limited",
+      "Symbol": "TPKHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "taksarpikhuwahpp2017@gmail.com",
+      "Website": "tpkhp.com.np"
+    },
+    {
+      "SN": "398",
+      "Name": "Snow Rivers Limited",
+      "Symbol": "SNORL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info@snowrivers.com.np",
+      "Website": "www.snowrivers.com.np"
+    },
+    {
+      "SN": "399",
+      "Name": "Sanigad Hydro Limited",
+      "Symbol": "SGHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydrosanigad@gmail.com",
+      "Website": "https://sanigadhydro.com.np"
+    },
+    {
+      "SN": "400",
+      "Name": "Kalanga Hydro Limited",
+      "Symbol": "KAHL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "hydrokalanga@gmail.com",
+      "Website": "www.kalangahydro.com.np"
+    },
+    {
+      "SN": "401",
+      "Name": "Everest Colour Limited",
+      "Symbol": "ECL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "ecinepal@gmail.com",
+      "Website": "www.everestcolour.com"
+    },
+    {
+      "SN": "402",
+      "Name": "Siddhartha Equity Fund 2",
+      "Symbol": "SEF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "laxman.ghimire@sbl.com.np",
+      "Website": "www.siddharthabank.com"
+    },
+    {
+      "SN": "403",
+      "Name": "Sanima Equity Fund-2",
+      "Symbol": "SAEF2",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "sanima@sanimabank.com",
+      "Website": "www.sanimabank.com"
+    },
+    {
+      "SN": "404",
+      "Name": "LS Horizon 12",
+      "Symbol": "LSH12",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "SN": "405",
+      "Name": "Reliable Samriddhi Yojana -2",
+      "Symbol": "RSY2",
+      "Status": "Active",
+      "Sector": "Life Insurance",
+      "Instrument": "Mutual Funds",
+      "Email": "share@reliablelife.com.np",
+      "Website": "https://reliablelife.com.np"
+    },
+    {
+      "SN": "406",
+      "Name": "Mount Everest Power Development Limited",
+      "Symbol": "MEPDL",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "mounteverestpower@gmail.com",
+      "Website": "www.mounteveresthydro.com"
+    },
+    {
+      "SN": "407",
+      "Name": "Sarvottam Paints Industries Limited",
+      "Symbol": "SAPIL",
+      "Status": "Active",
+      "Sector": "Manufacturing And Processing",
+      "Instrument": "Equity",
+      "Email": "sarvottampaintsnepal@gmail.com",
+      "Website": "www.sarvottampaints.com"
+    },
+    {
+      "SN": "408",
+      "Name": "6.25% Prime Bank Debenture, 2093",
+      "Symbol": "PBD93",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "santosh.baral@pcbl.com.np",
+      "Website": "www.primebank.com.np"
+    },
+    {
+      "SN": "409",
+      "Name": "7% Laxmi Sunrise Debenture 2092",
+      "Symbol": "LSD92",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "piyush.aryal@laxmisunrise.com",
+      "Website": "www.laxmisunrise.com"
+    },
+    {
+      "SN": "410",
+      "Name": "Beni Hydropower Project Limited",
+      "Symbol": "BENH",
+      "Status": "Active",
+      "Sector": "Hydro Power",
+      "Instrument": "Equity",
+      "Email": "info.benihydro@gmail.com",
+      "Website": "https://benihydro.com.np/"
+    },
+    {
+      "SN": "411",
+      "Name": "NIC ASIA Equity Opportunity Fund",
+      "Symbol": "NICEF",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "nica.nots@nicasiabank.com",
+      "Website": "www.nicasiabank.com"
+    },
+    {
+      "SN": "412",
+      "Name": "Muktinath Mutual Fund 2",
+      "Symbol": "MNMF2",
+      "Status": "Active",
+      "Sector": "Development Banks",
+      "Instrument": "Mutual Funds",
+      "Email": "info@muktinathbank.com.np",
+      "Website": ""
+    },
+    {
+      "SN": "413",
+      "Name": "6% RBBL Debenture 2089",
+      "Symbol": "RBBD89",
+      "Status": "Active",
+      "Sector": "Commercial Banks",
+      "Instrument": "Non-Convertible Debentures",
+      "Email": "info.rbb@rbb.com.np",
+      "Website": "www.rbb.com.np"
     }
   ]
 }
